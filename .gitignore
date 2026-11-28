@@ -1,0 +1,10 @@
+tests/out/
+tests/.private-terms
+tests/fixtures/*.png
+examples/**/dist/*-check/
+examples/sample-en-deck/dist/sample-en-deck-v1.html
+examples/sample-en-deck/dist/sample-en-deck-v2.html
+__pycache__/
+*.pyc
+fonts/
+.DS_Store

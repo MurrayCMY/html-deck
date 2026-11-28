@@ -1,0 +1,286 @@
+<section class="s" data-t="Cover" data-g="Overview">
+  <div class="stage dark">
+    <img class="bg-img" src="assets/hardware-site.jpg" alt="Industrial battery storage array">
+    <div class="scrim"></div>
+    <div class="frame bottom">
+      <div class="head" style="max-width:1040px">
+        <p class="kicker t">Seed Round · Sample Deck</p>
+        <h1 class="hero t">Autonomous dispatch for<br>industrial microgrids</h1>
+        <p class="lead t">Helios Grid cuts peak electricity bills by 28% with zero hardware retrofit</p>
+      </div>
+    </div>
+    <div class="foot"><span class="t">Fictional company · All figures are illustrative samples</span><span>%%VERSION%% · %%DATE%%</span></div>
+    <aside class="notes"><p>Open with the one-line value proposition: software-only peak shaving for factories with existing solar and battery assets.</p><p>Keep this slide under 20 seconds.</p></aside>
+  </div>
+</section>
+
+<section class="s" data-t="The Shift: Peak Shaving Visual" data-g="Overview">
+  <div class="stage">
+    <div class="frame">
+      <div class="head">
+        <p class="kicker t">The Shift</p>
+        <h2 class="title t">Static schedules miss tariff spikes—leaving 30% of savings behind</h2>
+      </div>
+      <div class="body">
+        <div class="compare">
+          <div class="before">
+            <p class="tag t">Status Quo · Fixed Timer EMS</p>
+            <!-- Visual: Missed peak spike SVG -->
+            <svg viewBox="0 0 680 240" class="chart-svg" style="height:230px">
+              <rect x="0" y="0" width="680" height="210" rx="10" fill="#FFFFFF" stroke="#D5DCE6"/>
+              <line x1="20" y1="70" x2="660" y2="70" stroke="#B54A3C" stroke-dasharray="6 6" stroke-width="1.5"/>
+              <text x="652" y="58" text-anchor="end" font-size="16" fill="#B54A3C" font-weight="700">Peak Tariff Threshold</text>
+              <!-- Red unshaved spike area -->
+              <path d="M350 70 C390 12, 455 12, 500 70 Z" fill="#B54A3C" fill-opacity=".22"/>
+              <path d="M24 175 C110 170, 170 120, 250 115 C320 110, 385 16, 430 18 C485 20, 520 125, 580 140 L656 155" fill="none" stroke="#64748B" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="428" cy="18" r="6" fill="#B54A3C"/>
+              <text x="444" y="34" font-size="16" fill="#B54A3C" font-weight="700">Unshaved spike (+$14K/mo)</text>
+              <text x="24" y="234" font-size="15" fill="#7C889B">00:00</text>
+              <text x="330" y="234" font-size="15" fill="#7C889B">12:00</text>
+              <text x="615" y="234" font-size="15" fill="#7C889B">24:00</text>
+            </svg>
+            <ul class="bullets small t" style="gap:14px">
+              <li>Fixed charge/discharge timers updated once a quarter</li>
+              <li>Blind to 15-minute utility tariff spikes and cloud cover</li>
+            </ul>
+          </div>
+          <div class="after">
+            <p class="tag t">Helios Grid · Autonomous Control</p>
+            <!-- Visual: Shaved flat peak SVG -->
+            <svg viewBox="0 0 680 240" class="chart-svg" style="height:230px">
+              <rect x="0" y="0" width="680" height="210" rx="10" fill="#F4F8FD" stroke="#C7D7EE"/>
+              <line x1="20" y1="70" x2="660" y2="70" stroke="#1E4B8F" stroke-dasharray="6 6" stroke-width="1.5"/>
+              <text x="652" y="58" text-anchor="end" font-size="16" fill="#1E4B8F" font-weight="700">Target Cap (Enforced)</text>
+              <!-- Original curve ghost -->
+              <path d="M24 175 C110 170, 170 120, 250 115 C320 110, 385 16, 430 18 C485 20, 520 125, 580 140 L656 155" fill="none" stroke="#94A3B8" stroke-dasharray="5 5" stroke-width="2"/>
+              <!-- Saved shaded region -->
+              <path d="M350 70 C390 12, 455 12, 500 70 Z" fill="#2D7A5F" fill-opacity=".22"/>
+              <!-- Autonomous clipped curve -->
+              <path d="M24 175 C110 170, 170 120, 250 115 C315 112, 345 72, 365 72 L490 72 C515 72, 535 128, 580 140 L656 155" fill="none" stroke="#1E4B8F" stroke-width="4" stroke-linecap="round"/>
+              <text x="425" y="52" text-anchor="middle" font-size="16" fill="#2D7A5F" font-weight="700">-28% peak shaved</text>
+              <text x="24" y="234" font-size="15" fill="#7C889B">00:00</text>
+              <text x="330" y="234" font-size="15" fill="#7C889B">12:00</text>
+              <text x="615" y="234" font-size="15" fill="#7C889B">24:00</text>
+            </svg>
+            <ul class="bullets small t" style="gap:14px">
+              <li>5-minute optimization across load, weather, and tariff</li>
+              <li>Software-only Modbus/OCPP onboarding in 48 hours</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span class="t">Visual contrast: 24h site load profile before vs. after autonomous dispatch</span><span>Helios Grid · %%VERSION%%</span></div>
+    <aside class="notes"><p>Let the two 24-hour curves tell the story in three seconds: legacy timers miss the afternoon tariff spike; Helios Grid clips it flat automatically.</p></aside>
+  </div>
+</section>
+
+<section class="s" data-t="Product: Live Control Console" data-g="Product">
+  <div class="stage alt">
+    <div class="frame">
+      <div class="head">
+        <p class="kicker t">Product</p>
+        <h2 class="title t">One autonomous console replaces manual site tuning</h2>
+      </div>
+      <div class="body">
+        <div class="split fill">
+          <div class="rows middle" style="gap:24px">
+            <div class="card" style="padding:26px 30px;flex-direction:row;align-items:center;gap:22px" data-step="1">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+              <div><h3 class="h3 t">Real-time dispatch</h3><p class="small ink2 t">Adjusts battery setpoints every 5 min.</p></div>
+            </div>
+            <div class="card" style="padding:26px 30px;flex-direction:row;align-items:center;gap:22px" data-step="2">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+              <div><h3 class="h3 t">Solar &amp; load forecast</h3><p class="small ink2 t">24h ahead ML model trained per factory.</p></div>
+            </div>
+            <div class="card" style="padding:26px 30px;flex-direction:row;align-items:center;gap:22px" data-step="3">
+              <div class="icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg></div>
+              <div><h3 class="h3 t">Automated bill audit</h3><p class="small ink2 t">Verified monthly savings for CFO sign-off.</p></div>
+            </div>
+          </div>
+          <!-- Sleek Dark UI Mockup -->
+          <div class="mockup">
+            <div class="mockup-bar"><i></i><i></i><i></i><span style="margin-left:8px">Helios OS · Site #14 (Austin Cold Storage) · LIVE</span></div>
+            <div class="mockup-body">
+              <div class="cols-3" style="gap:16px">
+                <div style="background:rgba(255,255,255,.05);border-radius:10px;padding:16px 18px">
+                  <div style="font-size:15px;color:#8FA8C8">GRID IMPORT</div>
+                  <div style="font:700 32px/1.2 var(--font-num);color:#fff;margin-top:4px">1.42 <span style="font-size:16px;color:#8FA8C8">MW</span></div>
+                </div>
+                <div style="background:rgba(255,255,255,.05);border-radius:10px;padding:16px 18px">
+                  <div style="font-size:15px;color:#8FA8C8">BATTERY DISCHARGE</div>
+                  <div style="font:700 32px/1.2 var(--font-num);color:#F59E0B;margin-top:4px">-0.68 <span style="font-size:16px;color:#FCD34D">MW</span></div>
+                </div>
+                <div style="background:rgba(45,122,95,.22);border:1px solid rgba(52,211,153,.3);border-radius:10px;padding:16px 18px">
+                  <div style="font-size:15px;color:#A7F3D0">MTD SAVINGS</div>
+                  <div style="font:700 32px/1.2 var(--font-num);color:#34D399;margin-top:4px">$18,420</div>
+                </div>
+              </div>
+              <div style="flex:1;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:18px;display:flex;flex-direction:column;min-height:0">
+                <div style="display:flex;justify-content:space-between;font-size:15px;color:#9FB4D3;margin-bottom:10px">
+                  <span>24-Hour Autonomous Dispatch Curve</span>
+                  <span><b style="color:#60A5FA">●</b> Net Grid &nbsp;&nbsp;<b style="color:#F59E0B">●</b> Solar &nbsp;&nbsp;<b style="color:#34D399">●</b> Battery</span>
+                </div>
+                <svg viewBox="0 0 760 250" class="chart-svg" style="flex:1">
+                  <g stroke="rgba(255,255,255,.08)" stroke-width="1">
+                    <line x1="0" y1="50" x2="760" y2="50"/><line x1="0" y1="115" x2="760" y2="115"/><line x1="0" y1="180" x2="760" y2="180"/>
+                  </g>
+                  <!-- Solar bell curve -->
+                  <path d="M120 220 C210 220, 270 55, 380 55 C490 55, 550 220, 640 220 Z" fill="#F59E0B" fill-opacity=".16"/>
+                  <path d="M120 220 C210 220, 270 55, 380 55 C490 55, 550 220, 640 220" fill="none" stroke="#F59E0B" stroke-width="3"/>
+                  <!-- Battery discharge band -->
+                  <path d="M410 220 C455 145, 520 120, 585 135 C625 145, 650 220, 690 220 Z" fill="#34D399" fill-opacity=".18"/>
+                  <path d="M410 220 C455 145, 520 120, 585 135 C625 145, 650 220, 690 220" fill="none" stroke="#34D399" stroke-width="3"/>
+                  <!-- Net grid load flattened -->
+                  <path d="M10 170 C100 165, 190 120, 280 118 L560 118 C620 118, 670 155, 750 162" fill="none" stroke="#60A5FA" stroke-width="3.5"/>
+                  <circle cx="510" cy="118" r="6" fill="#60A5FA"/>
+                  <line x1="510" y1="18" x2="510" y2="225" stroke="rgba(255,255,255,.25)" stroke-dasharray="4 4"/>
+                  <text x="522" y="34" font-size="16" fill="#E8EEF6">Peak shaved: -680 kW</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span class="t">Product interface mockup (illustrative live telemetry)</span><span>Helios Grid · %%VERSION%%</span></div>
+    <aside class="notes"><p>Walk through the three left cards (step by step) while pointing to the live dispatch console on the right.</p></aside>
+  </div>
+</section>
+
+<section class="s" data-t="Traction & Growth" data-g="Traction">
+  <div class="stage">
+    <div class="frame">
+      <div class="head">
+        <p class="kicker t">Traction</p>
+        <h2 class="title t">ARR grew 4.2x in 12 months with zero site churn</h2>
+      </div>
+      <div class="body">
+        <div class="split-r fill">
+          <div class="vbars">
+            <div class="vbar"><div class="col"><span class="val t">$0.4M</span><i style="--v:18%"></i></div><span class="lbl t">2024 Q4</span></div>
+            <div class="vbar"><div class="col"><span class="val t">$0.8M</span><i style="--v:36%"></i></div><span class="lbl t">2025 Q2</span></div>
+            <div class="vbar"><div class="col"><span class="val t">$1.7M</span><i style="--v:68%"></i></div><span class="lbl t">2025 Q4</span></div>
+            <div class="vbar hl"><div class="col"><span class="val t">$2.5M</span><i style="--v:100%"></i></div><span class="lbl t">2026 Q2</span></div>
+          </div>
+          <div class="rows middle">
+            <div class="card soft">
+              <div class="metric"><div class="num t">38</div><p class="label t">Live industrial sites across 6 states</p></div>
+            </div>
+            <div class="card">
+              <div class="metric"><div class="num t">28<small>%</small></div><p class="label t">Median peak-demand bill reduction</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span class="t">Illustrative traction figures</span><span>Helios Grid · %%VERSION%%</span></div>
+    <aside class="notes"><p>Anchor on the steep ARR inflection from Q4 2024 to Q2 2026 and zero churn across 38 live sites.</p></aside>
+  </div>
+</section>
+
+<section class="s" data-t="Seed Round Allocation" data-g="Plan">
+  <div class="stage tint">
+    <div class="frame">
+      <div class="head">
+        <p class="kicker t">The Ask</p>
+        <h2 class="title t">Raising $6M Seed to reach 150 sites and $8M ARR in 18 months</h2>
+      </div>
+      <div class="body">
+        <div class="split middle fill">
+          <!-- Crisp SVG Donut Chart -->
+          <div style="display:flex;align-items:center;justify-content:center">
+            <svg viewBox="0 0 360 360" style="width:360px;height:360px">
+              <circle cx="180" cy="180" r="132" fill="none" stroke="#D5DCE6" stroke-width="38"/>
+              <!-- 50% Navy -->
+              <circle cx="180" cy="180" r="132" fill="none" stroke="#1E4B8F" stroke-width="38" stroke-dasharray="414.7 829.4" transform="rotate(-90 180 180)"/>
+              <!-- 30% Slate Blue -->
+              <circle cx="180" cy="180" r="132" fill="none" stroke="#5B84C4" stroke-width="38" stroke-dasharray="248.8 829.4" stroke-dashoffset="-414.7" transform="rotate(-90 180 180)"/>
+              <!-- 20% Amber -->
+              <circle cx="180" cy="180" r="132" fill="none" stroke="#D08A2E" stroke-width="38" stroke-dasharray="165.9 829.4" stroke-dashoffset="-663.5" transform="rotate(-90 180 180)"/>
+              <text x="180" y="176" text-anchor="middle" font-size="56" font-weight="700" fill="#14233B">$6M</text>
+              <text x="180" y="210" text-anchor="middle" font-size="18" fill="#44546D">18-month runway</text>
+            </svg>
+          </div>
+          <div class="bars">
+            <div class="bar"><span class="t">Control &amp; ML Engine</span><div class="track"><i style="--v:50%"></i></div><span class="val t">50%</span></div>
+            <div class="bar"><span class="t">Enterprise Sales</span><div class="track"><i style="--v:30%;background:#5B84C4"></i></div><span class="val t">30%</span></div>
+            <div class="bar hl"><span class="t">Grid Integrations</span><div class="track"><i style="--v:20%"></i></div><span class="val t">20%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span class="t">Illustrative sample data</span><span>Helios Grid · %%VERSION%%</span></div>
+    <aside class="notes"><p>State the round size, runway, and the exact milestone we will hit before Series A: 150 sites and $8M ARR.</p></aside>
+  </div>
+</section>
+
+<section class="s" data-t="Backup: Pilot Case Study" data-g="Plan" data-hidden>
+  <div class="stage alt">
+    <div class="frame">
+      <div class="head">
+        <p class="kicker t">Backup Slide (Hidden by Default)</p>
+        <h2 class="title t">Cold-storage pilot cut peak charges by $142K in year one</h2>
+      </div>
+      <div class="body">
+        <div class="split fill">
+          <div class="rows middle">
+            <div class="metric"><div class="num t">$142<small>K</small></div><p class="label t">Verified first-year utility bill reduction (2.4 MWh existing battery)</p></div>
+            <p class="small ink2 t">Press G for Overview, then click the eye icon or press H to show or hide this backup slide anytime.</p>
+          </div>
+          <img class="cover-img" src="assets/hardware-site.jpg" alt="Austin cold-storage battery site">
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span class="t">Illustrative sample data</span><span>Helios Grid · %%VERSION%%</span></div>
+    <aside class="notes"><p>Keep hidden unless an investor asks for a concrete site-level payback breakdown.</p></aside>
+  </div>
+</section>
+
+<section class="s" data-t="Closing" data-g="Plan">
+  <div class="stage dark">
+    <svg class="bg-img" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="cg" cx="25%" cy="50%" r="60%">
+          <stop offset="0%" stop-color="#1E4B8F" stop-opacity=".42"/>
+          <stop offset="100%" stop-color="#0B1628" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1920" height="1080" fill="#0B1628"/>
+      <rect width="1920" height="1080" fill="url(#cg)"/>
+      <circle cx="1520" cy="540" r="380" fill="none" stroke="#9FB4D3" stroke-opacity=".08" stroke-width="1.5"/>
+      <circle cx="1520" cy="540" r="260" fill="none" stroke="#D08A2E" stroke-opacity=".18" stroke-width="1.5"/>
+      <circle cx="1520" cy="540" r="140" fill="none" stroke="#9FB4D3" stroke-opacity=".12" stroke-width="1.5"/>
+    </svg>
+    <div class="frame center">
+      <p class="quote t">Every industrial battery should pay for itself twice as fast.</p>
+      <p class="cite t">Helios Grid · hello@example.com</p>
+    </div>
+    <div class="foot"><span class="t">Thank you</span><span>%%VERSION%% · %%DATE%%</span></div>
+    <aside class="notes"><p>Pause here and open the floor for Q&amp;A. Press A1 + Enter if asked about unit economics.</p></aside>
+  </div>
+</section>
+
+<section class="s" data-t="Unit Economics" data-g="Appendix" data-appendix>
+  <div class="stage">
+    <div class="frame">
+      <div class="head">
+        <p class="kicker t">Appendix A1</p>
+        <h2 class="title t">Site-level unit economics pay back CAC in 4.5 months</h2>
+      </div>
+      <div class="body">
+        <table class="tbl">
+          <thead><tr><th>Metric</th><th class="num">2025 Actual</th><th class="num">2026 Target</th><th class="num">2027 Target</th></tr></thead>
+          <tbody>
+            <tr><td class="t">Active sites</td><td class="num t">24</td><td class="num t">80</td><td class="num t">210</td></tr>
+            <tr><td class="t">Average ACV per site</td><td class="num t">$64K</td><td class="num t">$68K</td><td class="num t">$72K</td></tr>
+            <tr><td class="t">Gross margin</td><td class="num t">79%</td><td class="num t">82%</td><td class="num t">85%</td></tr>
+            <tr class="hl"><td class="t">CAC payback (months)</td><td class="num t">5.2</td><td class="num t">4.5</td><td class="num t">3.8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="foot"><span class="t">Press A1 + Enter to jump directly here · Illustrative sample data</span><span>Helios Grid · %%VERSION%%</span></div>
+    <aside class="notes"><p>Walk through gross margin expansion as onboarding becomes fully automated.</p></aside>
+  </div>
+</section>

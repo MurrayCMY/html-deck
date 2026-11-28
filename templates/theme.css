@@ -1,0 +1,39 @@
+/* html-deck theme: forest (default)
+ * Brand changes go here only. Every component reads these variables.
+ * Copy this file, change the values, and point deck.json "theme" at it. */
+:root{
+  --font: 'NS', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-num: 'NS', 'Helvetica Neue', Arial, sans-serif;
+
+  /* colour */
+  --paper: #F5F4EE;      /* default slide background */
+  --paper-2: #ECEBE3;    /* alternate surface */
+  --card: #FFFFFF;       /* card surface */
+  --ink: #163936;        /* main text */
+  --ink-2: #47605C;      /* secondary text */
+  --muted: #7E918C;      /* captions, footers */
+  --line: #D8DCD3;       /* hairlines, borders */
+  --accent: #1F5E55;     /* brand colour */
+  --accent-2: #B7853F;   /* highlight colour */
+  --accent-soft: #E1EAE4;/* tinted surface */
+  --dark: #0F2B28;       /* dark slide background */
+  --on-dark: #F2F1EA;    /* text on dark */
+  --on-dark-2: #A9C8BC;  /* secondary text on dark */
+  --good: #2F7D5B;
+  --bad: #B4513F;
+
+  /* type scale (px on the 1920×1080 canvas) */
+  --fs-hero: 104px;
+  --fs-h1: 60px;
+  --fs-h2: 42px;
+  --fs-h3: 32px;
+  --fs-body: 28px;
+  --fs-small: 22px;
+  --fs-foot: 16px;
+  --fs-num: 96px;
+
+  /* spacing */
+  --pad: 120px;          /* outer margin on all four sides (≥120) */
+  --gap: 40px;
+  --radius: 14px;
+}

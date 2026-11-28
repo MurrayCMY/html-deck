@@ -1,0 +1,23 @@
+/* html-deck theme: mono (black & white) */
+:root{
+  --font: 'NS', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-num: 'NS', 'Helvetica Neue', Arial, sans-serif;
+  --paper: #FFFFFF;
+  --paper-2: #F2F2F2;
+  --card: #FFFFFF;
+  --ink: #111111;
+  --ink-2: #4A4A4A;
+  --muted: #8A8A8A;
+  --line: #DDDDDD;
+  --accent: #111111;
+  --accent-2: #E0412B;
+  --accent-soft: #F0F0F0;
+  --dark: #111111;
+  --on-dark: #F7F7F7;
+  --on-dark-2: #A8A8A8;
+  --good: #2E7D4F;
+  --bad: #C0392B;
+  --fs-hero: 104px; --fs-h1: 60px; --fs-h2: 42px; --fs-h3: 32px;
+  --fs-body: 28px; --fs-small: 22px; --fs-foot: 16px; --fs-num: 96px;
+  --pad: 120px; --gap: 40px; --radius: 10px;
+}

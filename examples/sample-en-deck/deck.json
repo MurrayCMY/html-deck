@@ -1,0 +1,9 @@
+{
+  "title": "Helios Grid · Seed Deck (Sample)",
+  "name": "sample-en-deck",
+  "version": "v3",
+  "date": "auto",
+  "lang": "en",
+  "theme": "navy",
+  "output": "dist"
+}

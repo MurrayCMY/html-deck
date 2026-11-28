@@ -1,0 +1,5 @@
+playwright>=1.40
+fonttools>=4.40
+brotli>=1.1
+Pillow>=10.0
+lxml>=4.9

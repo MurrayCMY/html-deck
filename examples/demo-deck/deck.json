@@ -1,0 +1,8 @@
+{
+  "title": "样例科技 · 融资路演（示例）",
+  "name": "demo-deck",
+  "version": "v1",
+  "date": "auto",
+  "theme": "forest",
+  "output": "dist"
+}
