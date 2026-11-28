@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1520"/>
+      <stop offset="100%" stop-color="#152030"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#2A5EA8" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#0E1520" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#glow)"/>
+  <!-- Subtle architectural slide frame motif on right -->
+  <g transform="translate(830, 58)">
+    <rect x="0" y="0" width="380" height="214" rx="10" fill="#101824" stroke="#FFFFFF" stroke-opacity=".14" stroke-width="1.2"/>
+    <rect x="18" y="18" width="68" height="7" rx="3.5" fill="#60A5FA" fill-opacity=".65"/>
+    <rect x="18" y="36" width="210" height="14" rx="4" fill="#F1F5F9" fill-opacity=".9"/>
+    <rect x="18" y="64" width="160" height="84" rx="8" fill="#192536" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="192" y="64" width="170" height="84" rx="8" fill="#192536" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <!-- Mini curve inside right panel -->
+    <path d="M206 132 C232 130, 248 90, 274 92 C300 94, 314 106, 348 102" fill="none" stroke="#D08A2E" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M206 132 C232 130, 250 112, 278 112 L348 112" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Mini presenter filmstrip below -->
+    <rect x="18" y="164" width="78" height="36" rx="4" fill="#1E4B8F" fill-opacity=".55" stroke="#60A5FA" stroke-width="1.2"/>
+    <rect x="106" y="164" width="78" height="36" rx="4" fill="#192536" stroke="#FFFFFF" stroke-opacity=".1"/>
+    <rect x="194" y="164" width="78" height="36" rx="4" fill="#192536" stroke="#FFFFFF" stroke-opacity=".1"/>
+    <rect x="282" y="164" width="80" height="36" rx="4" fill="#192536" stroke="#FFFFFF" stroke-opacity=".1"/>
+  </g>
+  <!-- Typography on left -->
+  <text x="68" y="96" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="3.2" fill="#8FA8C8">AI-AGENT SKILL · SINGLE-FILE HTML PRESENTATIONS</text>
+  <text x="68" y="164" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-1.2" fill="#F8FAFC">html-deck</text>
+  <text x="68" y="212" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="400" fill="#B6C4D6">One offline .html file that presents, edits live on stage, and exports to watermarked PDF.</text>
+  <g transform="translate(68, 244)">
+    <rect x="0" y="0" width="128" height="28" rx="14" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text x="64" y="19" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Studio Presenter</text>
+    <rect x="140" y="0" width="130" height="28" rx="14" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text x="205" y="19" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Live Edit &amp; Callout</text>
+    <rect x="282" y="0" width="126" height="28" rx="14" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text x="345" y="19" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Visual QA &amp; PDF</text>
+  </g>
+</svg>
