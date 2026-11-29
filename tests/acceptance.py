@@ -462,6 +462,21 @@ def item13(b, demo):
     check('13 演讲者视图切回简体中文', '页面导航' in pw.inner_text('#pgrid'))
     pw.click('#pgrid')
     check('13 缩略图条可折叠/展开', pw.evaluate("document.getElementById('pstrip-wrap').classList.contains('off')"))
+    # 13f) Direct 1-click browser PDF download (zero print dialog, exact 16:9)
+    p.keyboard.press('p')
+    p.fill('#dk-wm-in', '直接下载测试')
+    with p.expect_download(timeout=60000) as dl_pdf:
+        p.click('#dk-dlg [data-go]')
+    direct_pdf = OUT / 'direct-browser.pdf'
+    dl_pdf.value.save_as(direct_pdf)
+    try:
+        import fitz
+        dd = fitz.open(direct_pdf)
+        dsizes = {(round(pg.rect.width * 4 / 3), round(pg.rect.height * 4 / 3)) for pg in dd}
+        check('13 浏览器一键下载纯净 PDF（页数 + 严格 1920×1080）', len(dd) == st(p)['visible'] and dsizes == {(1920, 1080)}, f'{len(dd)} 页, {dsizes}')
+        dd[0].get_pixmap(dpi=96).save(str(OUT / 'direct-pdf-p1.png'))
+    except ImportError:
+        check('13 浏览器一键下载纯净 PDF', direct_pdf.stat().st_size > 10000)
     check('13 无 JS 错误', not errs, str(errs))
     ctx.close()
 

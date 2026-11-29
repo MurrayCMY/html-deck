@@ -129,10 +129,10 @@ body.dk-mobile #dk-ctrl,body.dk-mobile #dk-prog{display:none}
 body.dk-mobile #dk-mbar{display:block;position:fixed;left:0;right:0;top:0;z-index:60;padding:14px 16px;background:var(--dk-panel);color:var(--dk-mut);font:13px/1.5 var(--dk-ui);text-align:center;letter-spacing:.04em}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 @media print{
-@page{size:1920px 1080px;margin:0}
-html,body{overflow:visible!important;height:auto!important;background:#fff!important}
-#dk-deck{position:static!important;padding:0!important;overflow:visible!important}
-#dk-deck section.s{display:block!important;position:relative!important;left:0!important;top:0!important;transform:none!important;margin:0!important;animation:none!important;overflow:hidden;break-after:page;page-break-after:always;break-inside:avoid}
+@page{size:20in 11.25in;margin:0 !important}
+html,body{width:1920px!important;overflow:visible!important;height:auto!important;background:#fff!important}
+#dk-deck{position:static!important;width:1920px!important;padding:0!important;overflow:visible!important}
+#dk-deck section.s{display:block!important;position:relative!important;left:0!important;top:0!important;width:1920px!important;height:1080px!important;transform:none!important;margin:0!important;animation:none!important;overflow:hidden;break-after:page;page-break-after:always;break-inside:avoid}
 #dk-deck section.s.dk-noprint{display:none!important}
 #dk-deck section.s.dk-last{break-after:auto;page-break-after:auto}
 section.s [data-step]{opacity:1!important;transform:none!important}
@@ -153,7 +153,7 @@ var LANG=(Q.get('lang')||CFG.lang||'zh').toLowerCase().indexOf('en')===0?'en':'z
 var T={
  zh:{hidden:'隐藏页',app:'附录 ',mbar:'竖屏阅读模式 · 横屏后可翻页演示',prev:'上一页 ←',next:'下一页 →',grid:'缩略图 (G)',fs:'全屏 (F)',pres:'演讲者视图 (S)',pdf:'导出 PDF (P)',edit:'编辑模式 (E)',find:'搜索页面 (/)',laser:'激光笔 (L)',help:'快捷键 (?)',
   helpH:'演示快捷键 · SHORTCUTS',hNext:'下一页（有逐步内容时先逐步出现）',hPrev:'上一页',hGrid:'缩略图总览',hGridEdit:'（H 隐藏 / 显示，拖拽排序）',hFs:'全屏 / 退出全屏',hPres:'演讲者视图（备注、下一页、计时与倒计时）',hPdf:'导出 PDF（可加水印）',hFind:'快速搜索页面（标题 / 章节）',hLaser:'激光笔开关',hNum:'数字 + ',hNumD:'跳到正文第 N 页',hAppD:'跳到附录 A N',hHome:'第一页 / 最后一页',hBlk:'黑屏，任意键恢复',hEdit:'编辑模式（改字、加提示卡、换图、改备注，⌘S / Ctrl+S 另存）',hHelp:'打开 / 关闭本说明',space:'空格',
-  pdfH:'导出 PDF',wmLbl:'水印文字（留空则不加）',wmPh:'例如：仅供评估 · ',incApp:'包含附录',incHid:'包含隐藏页',pages:' 页',pdfTip:'点击“导出”后，在打印窗口中选择“另存为 PDF”。<br>每页 1920×1080，一页一张幻灯片。',cancel:'取消',exportBtn:'导出',
+  pdfH:'导出 PDF',wmLbl:'水印文字（留空则不加）',wmPh:'例如：仅供评估 · ',incApp:'包含附录',incHid:'包含隐藏页',pages:' 页',pdfTip:'<b>直接下载</b>：一键生成严格 16:9 纯净 PDF，无白边、无页眉页脚。<br><b>矢量打印</b>：调用系统打印（文字可选中，已在 Chrome/Edge 锁定 16:9 无边距）。',cancel:'取消',printBtn:'矢量打印',exportBtn:'直接下载 PDF',pdfProg:'正在生成纯净 PDF',pdfDone:'已下载纯净 PDF（严格 16:9 无白边）',pdfFail:'直接生成失败，已切换至打印导出',
   findPh:'输入标题、章节或页码快速跳转…',findEmpty:'没有匹配的页面',
   editMsg:'编辑中',calloutBtn:'+ 提示卡',notesBtn:'备注',saveBtn:'保存为新文件',exitBtn:'完成',noteH:'演讲备注 · 当前页',notePh:'每行一段，演讲者视图（S）中可见…',
   coHd:'现场 Wi-Fi',coBd:'网络：Venue_5G · 密码：2026',coStyle:{glass:'磨砂',light:'白底',accent:'主题色'},coAdded:'已添加提示卡：拖拽顶部移动，点击文字修改',imgSwapped:'已替换图片（记得保存）',
@@ -165,7 +165,7 @@ var T={
   boot:'按 <b>?</b> 查看快捷键 · / 搜页 · G 缩略图 · S 演讲者视图'},
  en:{hidden:'Hidden',app:'Appendix ',mbar:'Portrait reading mode · Rotate for presentation',prev:'Previous ←',next:'Next →',grid:'Overview (G)',fs:'Fullscreen (F)',pres:'Presenter view (S)',pdf:'Export PDF (P)',edit:'Edit mode (E)',find:'Find slide (/)',laser:'Laser pointer (L)',help:'Shortcuts (?)',
   helpH:'SHORTCUTS',hNext:'Next slide (or next reveal step)',hPrev:'Previous slide',hGrid:'Slide overview',hGridEdit:' (H hide/show, drag to reorder)',hFs:'Toggle fullscreen',hPres:'Presenter console (notes, timer, pacing)',hPdf:'Export PDF (optional watermark)',hFind:'Quick slide search (title / chapter)',hLaser:'Toggle laser pointer',hNum:'Number + ',hNumD:'Jump to slide N',hAppD:'Jump to appendix A N',hHome:'First / last slide',hBlk:'Black screen (any key to resume)',hEdit:'Edit text, callout box, images & notes (⌘S / Ctrl+S)',hHelp:'Toggle this help',space:'Space',
-  pdfH:'Export PDF',wmLbl:'Watermark text (leave blank for none)',wmPh:'e.g. Confidential · ',incApp:'Include appendix',incHid:'Include hidden slides',pages:' slides',pdfTip:'Click Export, then choose "Save as PDF" in the print dialog.<br>1920×1080, one slide per page.',cancel:'Cancel',exportBtn:'Export',
+  pdfH:'Export PDF',wmLbl:'Watermark text (leave blank for none)',wmPh:'e.g. Confidential · ',incApp:'Include appendix',incHid:'Include hidden slides',pages:' slides',pdfTip:'<b>Download PDF</b>: instant 16:9 clean PDF—no print dialog, no white bars, no headers/footers.<br><b>Vector Print</b>: browser print dialog with selectable text (16:9 borderless in Chrome/Edge).',cancel:'Cancel',printBtn:'Vector Print',exportBtn:'Download PDF',pdfProg:'Generating clean PDF',pdfDone:'Clean 16:9 PDF downloaded',pdfFail:'Direct PDF failed — falling back to Print',
   findPh:'Search slide title, chapter, or number…',findEmpty:'No matching slides',
   editMsg:'Editing',calloutBtn:'+ Callout',notesBtn:'Notes',saveBtn:'Save copy',exitBtn:'Done',noteH:'Speaker Notes · Current Slide',notePh:'One paragraph per line (shown in Presenter View)…',
   coHd:'Venue Wi-Fi',coBd:'Network: Venue_5G · Pass: 2026',coStyle:{glass:'Glass',light:'Light',accent:'Accent'},coAdded:'Callout added — drag handle to move, click text to edit',imgSwapped:'Image updated (remember to save)',
@@ -243,7 +243,7 @@ dlg.innerHTML='<div class="dk-card"><h4>'+T.pdfH+'</h4>'+
 '<label class="dk-chk"><input type="checkbox" id="dk-inc-app" checked> <span>'+T.incApp+'</span></label>'+
 '<label class="dk-chk"><input type="checkbox" id="dk-inc-hid"> <span>'+T.incHid+'</span></label>'+
 '<p class="dk-tip">'+T.pdfTip+'</p>'+
-'<div class="dk-btns"><button data-x>'+T.cancel+'</button><button data-go class="dk-pri">'+T.exportBtn+'</button></div></div>';
+'<div class="dk-btns"><button data-x>'+T.cancel+'</button><button data-print>'+T.printBtn+'</button><button data-go class="dk-pri">'+T.exportBtn+'</button></div></div>';
 var findMod=rt('div','dk-find','dk-modal');
 findMod.innerHTML='<div class="dk-card"><input type="text" id="dk-find-in" placeholder="'+T.findPh+'"><div id="dk-find-list"></div></div>';
 var editbar=rt('div','dk-editbar');
@@ -425,8 +425,70 @@ function openDlg(){if(mobile)return;var na=S.length-FIRST_APP,nh=S.filter(functi
  dlgHid.parentNode.querySelector('span').textContent=T.incHid+'（'+nh+T.pages+'）';dlgHid.disabled=!nh;
  if(!dlgWm.value)dlgWm.value=screenWm;dlg.classList.add('dk-on');setTimeout(function(){dlgWm.focus()},30)}
 function closeDlg(){dlgWm.blur();dlg.classList.remove('dk-on')}
-dlg.addEventListener('click',function(e){e.stopPropagation();if(e.target===dlg||e.target.closest('[data-x]'))closeDlg();else if(e.target.closest('[data-go]'))doExport()});
-function doExport(){var o={watermark:dlgWm.value.trim(),appendix:dlgApp.checked,hidden:dlgHid.checked};closeDlg();setTimeout(function(){preparePrint(o);W.print();cleanupPrint()},60)}
+dlg.addEventListener('click',function(e){e.stopPropagation();if(e.target===dlg||e.target.closest('[data-x]'))closeDlg();else if(e.target.closest('[data-print]'))doPrintExport();else if(e.target.closest('[data-go]'))doDirectExport()});
+function dlgOpts(){return{watermark:dlgWm.value.trim(),appendix:dlgApp.checked,hidden:dlgHid.checked}}
+function doPrintExport(){var o=dlgOpts();closeDlg();setTimeout(function(){preparePrint(o);W.print();cleanupPrint()},60)}
+function doDirectExport(){var o=dlgOpts();closeDlg();downloadPdf(o)}
+function buildPdfBytes(jpegs){
+ var WPT=1440,HPT=810,enc=new TextEncoder(),parts=[],off=0,xref=[0];
+ function addStr(s){var b=enc.encode(s);parts.push(b);off+=b.length}
+ function addBin(b){parts.push(b);off+=b.length}
+ function obj(n,s,bin,tail){xref[n]=off;addStr(n+' 0 obj\n'+s);if(bin){addBin(bin);addStr(tail||'')}addStr('\nendobj\n')}
+ addStr('%PDF-1.4\n%\xFF\xFF\xFF\xFF\n');
+ var kids=[],nObj=3;
+ for(var idx=0;idx<jpegs.length;idx++)kids.push((3+idx*3+2)+' 0 R');
+ obj(1,'<< /Type /Catalog /Pages 2 0 R >>');
+ obj(2,'<< /Type /Pages /Kids ['+kids.join(' ')+'] /Count '+jpegs.length+' >>');
+ for(var k=0;k<jpegs.length;k++){
+  var jpg=jpegs[k],imId=nObj++,ctId=nObj++,pgId=nObj++;
+  obj(imId,'<< /Type /XObject /Subtype /Image /Width 1920 /Height 1080 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+jpg.length+' >>\nstream\n',jpg,'\nendstream');
+  var stream='q '+WPT+' 0 0 '+HPT+' 0 0 cm /Im0 Do Q\n';
+  obj(ctId,'<< /Length '+stream.length+' >>\nstream\n'+stream+'endstream');
+  obj(pgId,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+WPT+' '+HPT+'] /Resources << /XObject << /Im0 '+imId+' 0 R >> >> /Contents '+ctId+' 0 R >>');
+ }
+ var xStart=off;
+ addStr('xref\n0 '+nObj+'\n0000000000 65535 f \n');
+ for(var j=1;j<nObj;j++)addStr(('0000000000'+xref[j]).slice(-10)+' 00000 n \n');
+ addStr('trailer\n<< /Size '+nObj+' /Root 1 0 R >>\nstartxref\n'+xStart+'\n%%EOF\n');
+ return new Blob(parts,{type:'application/pdf'})}
+function renderSlideJpeg(s,cssAll,wmText){
+ return new Promise(function(resolve,reject){
+  var src=s.querySelector('.stage');if(!src)return reject(new Error('no stage'));
+  var c=src.cloneNode(true);
+  c.querySelectorAll('script,.notes,[data-dk-rt]:not(.dk-wm)').forEach(function(x){x.remove()});
+  c.querySelectorAll('[contenteditable]').forEach(function(x){x.removeAttribute('contenteditable')});
+  c.querySelectorAll('[data-step]').forEach(function(x){x.style.opacity='1';x.style.transform='none'});
+  c.querySelectorAll('.dk-wm').forEach(function(x){x.remove()});
+  if(wmText){var h='';for(var r=0;r<7;r++){h+='<div>';for(var col=0;col<5;col++)h+='<span>'+esc(wmText)+'</span>';h+='</div>'}
+   var wm=D.createElement('div');wm.className='dk-wm';wm.innerHTML='<div class="dk-wm-g">'+h+'</div>';c.appendChild(wm)}
+  var wrap=D.createElement('div');wrap.setAttribute('xmlns','http://www.w3.org/1999/xhtml');
+  wrap.style.cssText='position:relative;width:1920px;height:1080px;overflow:hidden;margin:0;padding:0';
+  var sec=D.createElement('section');sec.className='s';sec.style.cssText='position:absolute;inset:0;width:1920px;height:1080px;display:block;margin:0';
+  sec.appendChild(c);wrap.appendChild(sec);
+  var baseCss='*{box-sizing:border-box}section.s>.stage{position:absolute;inset:0;overflow:hidden}.dk-wm{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:9999}.dk-wm-g{position:absolute;left:-480px;top:-540px;width:2880px;height:2160px;transform:rotate(-24deg);display:flex;flex-direction:column;justify-content:space-around}.dk-wm-g>div{display:flex;justify-content:space-around;white-space:nowrap}.dk-wm-g>div:nth-child(even){padding-left:360px}.dk-wm-g span{font:500 34px/1 NS,sans-serif;letter-spacing:.08em;color:rgba(128,128,128,.17)}';
+  var xhtml=new XMLSerializer().serializeToString(wrap);
+  var svg='<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080"><foreignObject width="100%" height="100%"><style xmlns="http://www.w3.org/1999/xhtml"><![CDATA['+baseCss+'\n'+cssAll+']]></style>'+xhtml+'</foreignObject></svg>';
+  var img=new Image();
+  img.onload=function(){try{var cv=D.createElement('canvas');cv.width=1920;cv.height=1080;var cx=cv.getContext('2d');cx.fillStyle='#FFFFFF';cx.fillRect(0,0,1920,1080);cx.drawImage(img,0,0,1920,1080);
+   var b64=cv.toDataURL('image/jpeg',0.92).split(',')[1],raw=atob(b64),u8=new Uint8Array(raw.length);
+   for(var m=0;m<raw.length;m++)u8[m]=raw.charCodeAt(m);resolve(u8)}catch(err){reject(err)}};
+  img.onerror=function(){reject(new Error('svg render error'))};
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)})}
+function downloadPdf(o){
+ o=o||{};var wm=o.watermark!=null?o.watermark:screenWm;
+ var list=[];S.forEach(function(s,k){if((o.appendix!==false||!isApp(k))&&(o.hidden||!hidden(k)))list.push(s)});
+ if(!list.length)return Promise.resolve(0);
+ var cssAll=[].slice.call(D.querySelectorAll('head style:not(#dk-shell-css)')).map(function(st){return st.textContent||''}).join('\n');
+ var jpegs=[];
+ say(T.pdfProg+' (0/'+list.length+')…',60000);
+ var p=Promise.resolve();
+ list.forEach(function(s,idx){p=p.then(function(){say(T.pdfProg+' ('+(idx+1)+'/'+list.length+')…',60000);return renderSlideJpeg(s,cssAll,wm).then(function(u8){jpegs.push(u8)})})});
+ return p.then(function(){
+  var blob=buildPdfBytes(jpegs),a=D.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download=(D.title||'deck').replace(/[\\/:*?"<>|]/g,'_')+(CFG.version?'-'+CFG.version:'')+'.pdf';
+  D.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1500);
+  say(T.pdfDone,2400);return jpegs.length
+ },function(){say(T.pdfFail,2400);preparePrint(o);W.print();cleanupPrint();return 0})}
 function preparePrint(o){o=o||{};printing=true;var inc=[];
  S.forEach(function(s,k){var ok=(o.appendix!==false||!isApp(k))&&(o.hidden||!hidden(k));s.classList.toggle('dk-noprint',!ok);s.classList.remove('dk-last');if(ok)inc.push(k)});
  if(inc.length)S[inc[inc.length-1]].classList.add('dk-last');
@@ -567,7 +629,7 @@ addEventListener('keydown',function(e){var k=e.key;
   else if(k==='ArrowUp'){e.preventDefault();findSel=Math.max(0,findSel-1);renderFind()}
   else if(k==='Enter'){e.preventDefault();var h=findHits[findSel];if(h){closeFind();go(h.k)}}
   e.stopPropagation();return}
- if(dlg.classList.contains('dk-on')){if(k==='Escape'){e.preventDefault();closeDlg()}else if(k==='Enter'){e.preventDefault();doExport()}e.stopPropagation();return}
+ if(dlg.classList.contains('dk-on')){if(k==='Escape'){e.preventDefault();closeDlg()}else if(k==='Enter'){e.preventDefault();doDirectExport()}e.stopPropagation();return}
  if(editing){if(k==='Escape'){e.preventDefault();if(typing(e))e.target.blur();else toggleEdit();return}
   if(typing(e))return;
   if(k==='e'||k==='E'){e.preventDefault();toggleEdit();return}
@@ -601,6 +663,6 @@ fit();go(i0>=0?i0:firstVis());
 if(!mobile){wake();setTimeout(function(){say(T.boot,2600)},400)}
 W.dk={go:go,next:next,prev:prev,state:function(){return{index:i,step:st,label:lab(i),total:N,visible:NUM.filter(function(x){return x!=null}).length,firstAppendix:FIRST_APP,editing:editing,dirty:dirty,laser:laser,lang:LANG,mobile:mobile,readonly:READONLY}},
  labels:function(){return NUM.slice()},openGrid:openGrid,closeGrid:closeGrid,openFind:openFind,closeFind:closeFind,toggleLaser:toggleLaser,toggleHidden:toggleHidden,reorder:reorder,toggleEdit:toggleEdit,toggleNotes:toggleNotes,addCallout:addCallout,serialize:serialize,save:save,
- preparePrint:preparePrint,cleanupPrint:cleanupPrint,openPresenter:openPresenter,presenter:function(){return pw},config:CFG,version:'2.0'};
+ preparePrint:preparePrint,cleanupPrint:cleanupPrint,downloadPdf:downloadPdf,openPresenter:openPresenter,presenter:function(){return pw},config:CFG,version:'2.1'};
 })();
 </script></body></html>
